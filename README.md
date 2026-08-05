@@ -11,7 +11,7 @@
 
 ### `✦  Maggie  ✦`　`(=^･ω･^=)∫`　`☕`　`🍰`
 
-**CS Student · Sophomore · Theory ↔ Engineering**
+**CS Student · Sophomore**
 
 </div>
 
@@ -22,7 +22,7 @@
 - 🎓 CS major — bridging theory and real systems
 - 🛠️ Building: **AI news aggregator** & full-stack portfolio
 - 📚 Learning: OS internals · Java backend · web
-- 🍰 Fun: chiffon cakes · heavy reader · coffee & cats `ฅ^•ﻌ•^ฅ`
+- 🍰 Fun: baking · reading · coffee & doggie `ฅ^•ﻌ•^ฅ`
 
 ---
 
@@ -52,7 +52,7 @@
 
 | | |
 |---|---|
-| 🌐 | Full-stack portfolio |
+| 🌐 | Full-stack developer |
 | 📖 | OS · Java backend · Web |
 
 ---
@@ -65,8 +65,8 @@
 
 ```
 　 ／l、    　 　　♪
-ﾞ（ﾟ､ ｡ ７　　　 cake time
-　 l、ﾞ ~ヽ　　　　　
+ﾞ（ﾟ､ ｡ ７　　　
+　 l、ﾞ ~ヽ　 ノ　　　
 　 じしf_, )ノ　　　
 ```
 
