@@ -49,9 +49,8 @@
 ---
 
 ## 🐾 Now
-
-| | |
-| 🌐 | Full-stack developer |
+|---|---|
+| 🌐 | Full-stack developer · student |
 | 📖 | OS · Java backend · Web |
 
 ---
