@@ -14,10 +14,10 @@
 
 ## 🍵 About Me
 
-- 🎓 CS major — bridging theory and real systems
-- 🛠️ Building: **AI news aggregator** & full-stack portfolio
+- 🎓 CS major
+- 🛠️ Building: full-stack websites
 - 📚 Learning: OS internals · Java backend · web
-- 🍰 Fun: baking · reading · coffee & doggie `ฅ^•ﻌ•^ฅ`
+- 🍰 Fun: baking · reading · coffee & doggie 
 
 ---
 
