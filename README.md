@@ -43,12 +43,6 @@
 
 ---
 
-## 🐾 Now
-|---|---|
-| 🌐 | Full-stack developer · student |
-| 📖 | OS · Java backend · Web |
-
----
 
 ## 🍡 Find me
 
