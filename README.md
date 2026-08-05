@@ -51,7 +51,6 @@
 ## 🐾 Now
 
 | | |
-|---|---|
 | 🌐 | Full-stack developer |
 | 📖 | OS · Java backend · Web |
 
