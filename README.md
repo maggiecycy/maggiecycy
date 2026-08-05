@@ -52,7 +52,6 @@
 
 | | |
 |---|---|
-| 🧩 | AI news aggregator |
 | 🌐 | Full-stack portfolio |
 | 📖 | OS · Java backend · Web |
 
@@ -63,8 +62,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-EDE6DC?style=for-the-badge&logo=github&logoColor=5C4A3D)](https://github.com/maggiecycy)
 
 <div align="center">
-
-`♡(｡- ω -)`　thanks for stopping by　`(=①ω①=)`
 
 ```
 　 ／l、    　 　　♪
