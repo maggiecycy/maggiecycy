@@ -17,7 +17,7 @@
 - 🎓 CS major
 - 🛠️ Building: full-stack websites
 - 📚 Learning: OS internals · Java backend · web
-- 🍰 Fun: baking · reading · coffee & doggie 
+- 🍰 Fun: baking · reading · coffee · doggie 
 
 ---
 
